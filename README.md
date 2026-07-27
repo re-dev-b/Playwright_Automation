@@ -1,4 +1,4 @@
-# IT23710238-ITPM
+ITPM
 
 ##### ITPM Assignment 1 - Playwright Automation
 
